@@ -1,0 +1,67 @@
+.App {
+  text-align: center;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+}
+
+.filter,
+.add-movie {
+  margin: 2rem 0;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filter input,
+.add-movie input {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.add-movie button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #646cff;
+  color: white;
+  cursor: pointer;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.movie-card {
+  background-color: rgba(0,0,0,0.7);
+  color: white;
+  width: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movie-card h3 {
+  margin: 0.5rem 0;
+}
+
+.movie-card p {
+  font-size: 0.9rem;
+  padding: 0 0.5rem;
+}
+
+.movie-card strong {
+  display: block;
+  margin: 0.5rem 0;
+  color: gold;
+}
